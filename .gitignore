@@ -1,0 +1,6 @@
+# binários e objetos gerados na compilação
+*.exe
+*.o
+*.out
+a.out
+tempCodeRunnerFile.c

@@ -1,0 +1,17 @@
+Exemplo de grafo com ciclo.
+É o mesmo apresentado na aula.
+bla ble bli
+------------------------------------------------------------
+TAREFA        DESCRICAO            DURACAO  TAREFAS 
+                                   SEMANAS  PRECEDENTES
+------------------------------------------------------------
+  f   fff                             3     c,e
+  g   ggg                             3     f
+  h   hhh                             3     d,e,i
+  i   iii                             3     f,g
+  a   aaa                             3     .
+  b   bbb                             3     a,c
+  c   ccc                             3     a,g
+  d   ddd                             3     b
+  e   eee                             3     b
+------------------------------------------------------------
