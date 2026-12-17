@@ -12,6 +12,8 @@ Os labs fazem parte de duas disciplinas do **ITA (Instituto Tecnológico de Aero
 - **CES-10, Introdução à Computação:** os fundamentos da linguagem C.
 - **CES-11, Algoritmos e Estruturas de Dados:** tipos abstratos de dados, estruturas, algoritmos clássicos e análise de complexidade.
 
+Todo o código dos labs foi escrito por mim, sem ferramentas de IA.
+
 Cada pasta é um exercício, com o código, os arquivos de exemplo (quando há) e um README que explica o sentido do lab, a missão, o que o código faz, o que o lab treina e um destaque técnico, em português e em inglês.
 
 ### Os exercícios
@@ -55,6 +57,8 @@ The labs belong to two courses at **ITA (Instituto Tecnológico de Aeronáutica,
 
 - **CES-10, Introduction to Computing:** the fundamentals of C.
 - **CES-11, Algorithms and Data Structures:** abstract data types, data structures, classic algorithms and complexity analysis.
+
+All lab code was written by me, without AI tools.
 
 Each folder is one exercise, with the code, sample files (when there are any) and a README explaining the purpose of the lab, the mission, what the code does, what it trains and a technical highlight, in Portuguese and English.
 
